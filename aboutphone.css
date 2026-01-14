@@ -1,0 +1,85 @@
+/* CSS RESET */
+body {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+/* NAVIGATION BAR */
+#navbar{
+    margin: 12px 10px;
+}
+#navbar ul {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+#navbar ul li {
+    margin: 0 10px;
+}
+
+#navbar ul li a {
+    font-family: "Ubuntu", sans-serif;
+    font-size: 1rem;
+}
+
+/* HOME SECTION */
+.home{
+    padding: 12px 0px 12px 0px;
+}
+.home h2 {
+    padding: 0px 20px 0px 20px;
+}
+
+.home p {
+    padding: 0px 30px 0px 30px;
+}
+
+.btn {
+    display: block;
+    padding: 20px 50px;
+    margin: auto;
+}
+
+/* CHEF IMAGES */
+.chefs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 2rem;
+    padding: 20px;
+}
+
+.chef img {
+    height: auto;
+    width: 100%;
+    display: block;
+}
+
+/* IMAGES SECTION */
+.images {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 20px;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px; /* optional */
+}
+
+/* BOXES */
+@media (max-width: 900px) {
+    .box {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* FOOTER SECTION */
+.ftr{
+    font-size: 10px;
+}
